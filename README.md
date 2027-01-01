@@ -19,6 +19,11 @@ Especially recommended for users of languages whose IME requires a conversion-co
 - Japanese and English available.
 - No ads, tracking, or network access.
 
+## Installation
+
+Download the APK from Releases and install it.  
+Since this is not distributed via Google Play, you will need to allow installation from unknown sources.
+
 ## Usage
 
 - The app list is created automatically on first launch.
