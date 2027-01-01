@@ -19,8 +19,8 @@ android {
         applicationId = "io.github.fiendforge.flauncher"
         minSdk = 26
         targetSdk = 36
-        versionCode = 51
-        versionName = "0.51"
+        versionCode = 100
+        versionName = "1.00"
     }
 
     signingConfigs {
