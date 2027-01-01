@@ -1,0 +1,16 @@
+# Build outputs
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+
+# Signing material must never be committed
+*.jks
+*.keystore
+keystore.properties
+
+# Internal notes / AI working files
+SPEC.md
+*.local.md

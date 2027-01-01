@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings gear: same 6-tooth shape as the mod mark, without the
+     white edge. Tinted at runtime with the text color. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M10.08,5.36 L10.08,2.40 L13.92,2.40 L13.92,5.36 L14.32,5.49 L14.71,5.64 L15.09,5.82 L15.46,6.01 L15.81,6.23 L16.15,6.48 L16.48,6.74 L16.79,7.02 L19.35,5.54 L21.27,8.86 L18.71,10.34 L18.80,10.75 L18.86,11.17 L18.90,11.58 L18.91,12.00 L18.90,12.42 L18.86,12.83 L18.80,13.25 L18.71,13.66 L21.27,15.14 L19.35,18.46 L16.79,16.98 L16.48,17.26 L16.15,17.52 L15.81,17.77 L15.46,17.99 L15.09,18.18 L14.71,18.36 L14.32,18.51 L13.92,18.64 L13.92,21.60 L10.08,21.60 L10.08,18.64 L9.68,18.51 L9.29,18.36 L8.91,18.18 L8.54,17.99 L8.19,17.77 L7.85,17.52 L7.52,17.26 L7.21,16.98 L4.65,18.46 L2.73,15.14 L5.29,13.66 L5.20,13.25 L5.14,12.83 L5.10,12.42 L5.09,12.00 L5.10,11.58 L5.14,11.17 L5.20,10.75 L5.29,10.34 L2.73,8.86 L4.65,5.54 L7.21,7.02 L7.52,6.74 L7.85,6.48 L8.19,6.23 L8.54,6.01 L8.91,5.82 L9.29,5.64 L9.68,5.49 Z M12,8.54 a3.46,3.46 0 1,0 0.01,0 Z"
+        android:fillColor="#000000"
+        android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FiendLauncher</string>
+    <string name="settings">設定</string>
+    <string name="back">戻る</string>
+    <string name="building_list">アプリ一覧を作成中…</string>
+    <string name="no_match">一致なし</string>
+    <string name="cannot_launch">起動できない: %1$s</string>
+    <string name="launch_failed">起動失敗: %1$s</string>
+    <string name="update_list">アプリ一覧を更新</string>
+    <string name="updating">更新中…</string>
+    <string name="update_result">追加 %1$d / 削除 %2$d / 合計 %3$d</string>
+    <string name="clear_priority">優先度をクリア</string>
+    <string name="clear_priority_confirm">全エントリの優先度を0に戻す。よろしいか？</string>
+    <string name="cleared">クリアした</string>
+    <string name="show_label">表示: </string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+    <string name="close">閉じる</string>
+    <string name="hide_from_candidates">候補に出さない</string>
+    <string name="add_mod">mod追加</string>
+    <string name="mod_add_title">modエントリ追加</string>
+    <string name="mod_edit_title">modエントリ編集</string>
+    <string name="label">表示名</string>
+    <string name="label_info">候補一覧に出る名前。元のアプリ名と変えてよい。</string>
+    <string name="alias">エイリアス</string>
+    <string name="alias_info">検索用の別名。空白区切りで複数可。日本語名のアプリをローマ字で引くために使う。</string>
+    <string name="uri">URI</string>
+    <string name="uri_info">対象を指定するURI。ファイルなら file:///storage/emulated/0/…、Webページなら https://…、地図なら geo:0,0?q=地名 など。ファイルピッカーで選ぶと content:// 形式になる。</string>
+    <string name="file">ファイル</string>
+    <string name="action">アクション</string>
+    <string name="action_info">何をするか。空なら通常起動（URIがあればVIEW扱い）。VIEW=開く、SEND=共有、EDIT=編集、WEB_SEARCH=Web検索。</string>
+    <string name="candidates">候補</string>
+    <string name="mime_type">MIMEタイプ</string>
+    <string name="mime_info">対象の種類。SENDでテキストを渡すときは text/plain が要る。通常は空でよい。</string>
+    <string name="extras_info">追加の引数。1行1件 key=value。true/falseと整数は型付きで渡る。共有テキストは android.intent.extra.TEXT=…、検索語は query=…。</string>
+    <string name="templates">雛形</string>
+    <string name="activity">Activity</string>
+    <string name="activity_info">起動する画面のクラス名。公開Activity一覧から選ぶと、エディタやビューア等の特定機能へ直接飛べる。</string>
+    <string name="activity_list">一覧</string>
+    <string name="action_candidates">アクション候補</string>
+    <string name="action_empty">（空）通常起動 / URIがあればVIEW</string>
+    <string name="action_view">VIEW: URIを開く</string>
+    <string name="action_send">SEND: テキスト等を共有</string>
+    <string name="action_edit">EDIT: URIを編集</string>
+    <string name="action_main">MAIN: 通常の入口</string>
+    <string name="action_web_search">WEB_SEARCH: Web検索</string>
+    <string name="action_search">SEARCH: アプリ内検索</string>
+    <string name="extras_templates">extras雛形</string>
+    <string name="tpl_shared_text">共有テキスト（SEND用）</string>
+    <string name="tpl_query">検索語（SEARCH / WEB_SEARCH用）</string>
+    <string name="tpl_subject">件名（SEND用）</string>
+    <string name="exported_activities">公開Activity</string>
+    <string name="no_exported">公開Activityが見つからない</string>
+    <string name="language">言語</string>
+    <string name="language_system">自動</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_en">英語</string>
+    <string name="back_to_top">↑ トップに戻る</string>
+    <string name="export_json">エイリアス/modをエクスポート (JSON)</string>
+    <string name="import_json">エイリアス/modをインポート (JSON)</string>
+    <string name="import_confirm">インポートすると現在のエイリアスとmodエントリは全て置き換わる。続ける？</string>
+    <string name="exported">エクスポートした</string>
+    <string name="import_result">インポート: エイリアス %1$d / mod %2$d / 無視 %3$d</string>
+    <string name="import_export_failed">失敗: %1$s</string>
+    <string name="priority">優先度</string>
+    <string name="priority_info">並び順の重み。-127〜128。起動のたびに+1。マイナスにすると下位に回る。</string>
+    <string name="reset">リセット</string>
+</resources>
