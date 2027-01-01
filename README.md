@@ -1,36 +1,41 @@
 # FiendLauncher
 
-コマンドパレット型のAndroid用アプリランチャー。
-独自キーボードインターフェイスによる高速なアプリ起動が可能。
-IMEに変換確定動作がある言語のユーザーに特におすすめ。
+[Japanese](READMEJP.md) [English](README.md)
 
-![スクリーンショット](docs/ss1.webp)
+A command-palette-style app launcher for Android.
+Its own keyboard interface enables fast app launching.
+Especially recommended for users of languages whose IME requires a conversion-confirmation step.
 
-## 特徴
+![Screenshot](docs/ss1.webp)
 
-- 独自キーボードを備える事で、変換確定の動作がなくストレスのない起動が可能。ハードウェアキーボードにも対応。
-- アプリ名･パッケージ名による検索起動の他、エイリアスを設定して任意の文字列による検索も可能。
-- modエントリにより、公開アクティビティなどを利用したカスタム起動が可能。(上級者向け機能につき、動作による損害は自己責任で。)
-- よく使うアプリは候補で上位に表示され、手動で優先度を設定する事も出来る。
-- 設定の手動エクスポート/インポートが可能。
-- 日本語と英語が利用可能。
-- 広告･トラッキング･ネットワークアクセスなし。
+## Features
 
-## 使い方
+- Built-in keyboard with no conversion-confirmation step, for stress-free launching.
+- Hardware keyboard support.
+- Search by app name or package name, plus aliases for searching by arbitrary strings.
+- Mod entries enable custom launching via exported activities and similar. (Advanced feature; use at your own risk.)
+- Frequently used apps rank higher in the candidates, and priority can also be set manually.
+- Manual export/import of settings.
+- Japanese and English available.
+- No ads, tracking, or network access.
 
-- 初回起動時にはアプリ一覧が自動で作成されるが、新規アプリの自動追加は行わないので、設定(歯車マーク)からアプリ一覧の更新を手動で行う必要がある
-- キーボードで英字を入力すると候補が絞り込まれるので、ENTキーまたは候補をタップでアプリを起動。
-- カーソルキーをフリック操作で入力欄のカーソル移動と候補の選択が行える。
-- 歯車ボタンから設定。アプリ一覧の更新･エイリアス編集･設定のエクスポート/インポートなどが可能。
+## Usage
 
-## ビルド
+- The app list is created automatically on first launch.
+- Search words match both app names and package names. Setting an alias adds search words.
+- New apps are not added automatically, so refresh the app list manually from settings (gear icon).
+- Type letters on the keyboard to narrow down candidates, then press ENT or tap a candidate to launch.
+- Flick the cursor key to move the input cursor and select candidates.
+- The gear button opens settings: app list refresh, alias editing, settings export/import, and more.
 
-JDK 17以降とAndroid SDK（compileSdk 37）が必要。
+## Build
+
+Requires JDK 17 or later and the Android SDK (compileSdk 37).
 
 ```sh
 ./gradlew assembleDebug
 ```
 
-## ライセンス
+## License
 
 [Apache License 2.0](LICENSE)
